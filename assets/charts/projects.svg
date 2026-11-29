@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="223.2pt" viewBox="0 0 720 223.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:description>Data-extraction-from-files-using-RAG: 58 commits, dynamic-survey-management: 48 commits, Kidney_Disease_Classification: 27 commits, daily_task_app: 23 commits, Kidney_Disease_Classification_org: 20 commits</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 223.2 
+L 720 223.2 
+L 720 0 
+L 0 0 
+z
+" style="fill: #152536"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 302.4 207.576 
+L 676.8 207.576 
+L 676.8 69.192 
+L 302.4 69.192 
+z
+" style="fill: #152536"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 302.4 75.482182 
+L 622.4 75.482182 
+L 622.4 91.413647 
+L 302.4 91.413647 
+z
+" clip-path="url(#p118263ad92)" style="fill: #8fbaff"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 302.4 102.950225 
+L 567.227586 102.950225 
+L 567.227586 118.88169 
+L 302.4 118.88169 
+z
+" clip-path="url(#p118263ad92)" style="fill: #8fbaff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 302.4 130.418268 
+L 451.365517 130.418268 
+L 451.365517 146.349732 
+L 302.4 146.349732 
+z
+" clip-path="url(#p118263ad92)" style="fill: #8fbaff"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 302.4 157.88631 
+L 429.296552 157.88631 
+L 429.296552 173.817775 
+L 302.4 173.817775 
+z
+" clip-path="url(#p118263ad92)" style="fill: #8fbaff"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 302.4 185.354353 
+L 412.744828 185.354353 
+L 412.744828 201.285818 
+L 302.4 201.285818 
+z
+" clip-path="url(#p118263ad92)" style="fill: #8fbaff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="ytick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f4f8fa" x="294.4" y="87.247133" transform="rotate(-0 294.4 87.247133)">Data-extraction-from-files-using-RAG</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f4f8fa" x="294.4" y="114.715176" transform="rotate(-0 294.4 114.715176)">dynamic-survey-management</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f4f8fa" x="294.4" y="142.183219" transform="rotate(-0 294.4 142.183219)">Kidney_Disease_Classification</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f4f8fa" x="294.4" y="169.651262" transform="rotate(-0 294.4 169.651262)">daily_task_app</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #f4f8fa" x="294.4" y="197.119304" transform="rotate(-0 294.4 197.119304)">Kidney_Disease_Classification_org</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f8fa" x="627.4" y="86.207289" transform="rotate(-0 627.4 86.207289)">58</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f8fa" x="572.227586" y="113.675332" transform="rotate(-0 572.227586 113.675332)">48</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f8fa" x="456.365517" y="141.143375" transform="rotate(-0 456.365517 141.143375)">27</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f8fa" x="434.296552" y="168.611418" transform="rotate(-0 434.296552 168.611418)">23</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f8fa" x="417.744828" y="196.079461" transform="rotate(-0 417.744828 196.079461)">20</text>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f4f8fa" x="32.4" y="24.552" transform="rotate(-0 32.4 24.552)">Commits by project</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b9cad7" x="32.4" y="46.872" transform="rotate(-0 32.4 46.872)">My all-time commits on the default branch of each leading public project</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p118263ad92">
+   <rect x="302.4" y="69.192" width="374.4" height="138.384"/>
+  </clipPath>
+ </defs>
+</svg>
