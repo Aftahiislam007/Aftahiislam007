@@ -18,11 +18,11 @@ I build HR and ERP software that helps teams track working hours, find employee 
 
 <!-- activity:start -->
 
-**319 contributions** on my GitHub calendar · 23 Nov 2025 – 29 Nov 2026
+**322 contributions** on my GitHub calendar · 23 Nov 2025 – 29 Nov 2026
 
 | Commit contributions | Pull requests opened | Pull request reviews |
 | ---: | ---: | ---: |
-| 148 | 47 | 0 |
+| 134 | 42 | 0 |
 
 **Top languages by code size** across my public, non-fork projects · Jupyter Notebook 34% · PHP 32% · C# 9% · CSS 7%
 
