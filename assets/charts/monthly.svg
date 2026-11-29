@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:description>December 2025: 13, January 2026: 82, February 2026: 81, March 2026: 6, April 2026: 12, May 2026: 2, June 2026: 5, July 2026: 52, August 2026: 36, September 2026: 5, October 2026: 0, November 2026: 25</dc:description>
+    <dc:description>December 2025: 13, January 2026: 82, February 2026: 81, March 2026: 6, April 2026: 12, May 2026: 2, June 2026: 5, July 2026: 52, August 2026: 36, September 2026: 5, October 2026: 0, November 2026: 27</dc:description>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -159,7 +159,7 @@ L 687.6 78.186389
    </g>
    <g id="FillBetweenPolyCollection_1">
     <defs>
-     <path id="m21da4a4c14" d="M 72.953846 -33.48 
+     <path id="m41f62ec189" d="M 72.953846 -33.48 
 L 72.953846 -49.59041 
 L 127.107692 -135.099512 
 L 181.261538 -133.86025 
@@ -171,7 +171,7 @@ L 452.030769 -97.921642
 L 506.184615 -78.093444 
 L 560.338462 -39.676312 
 L 614.492308 -33.48 
-L 668.646154 -64.461559 
+L 668.646154 -66.940083 
 L 668.646154 -33.48 
 L 668.646154 -33.48 
 L 614.492308 -33.48 
@@ -189,7 +189,7 @@ z
 " style="stroke: #76dec6; stroke-opacity: 0.12"/>
     </defs>
     <g clip-path="url(#p1471dcf345)">
-     <use xlink:href="#m21da4a4c14" x="0" y="223.2" style="fill: #76dec6; fill-opacity: 0.12; stroke: #76dec6; stroke-opacity: 0.12"/>
+     <use xlink:href="#m41f62ec189" x="0" y="223.2" style="fill: #76dec6; fill-opacity: 0.12; stroke: #76dec6; stroke-opacity: 0.12"/>
     </g>
    </g>
    <g id="line2d_21">
@@ -204,7 +204,7 @@ L 452.030769 125.278358
 L 506.184615 145.106556 
 L 560.338462 183.523688 
 L 614.492308 189.72 
-L 668.646154 158.738441 
+L 668.646154 156.259917 
 " style="fill: none; stroke: #76dec6; stroke-width: 2.5; stroke-linecap: square"/>
     <defs>
      <path id="m02ec798839" d="M 0 2.5 
@@ -231,7 +231,7 @@ z
      <use xlink:href="#m02ec798839" x="506.184615" y="145.106556" style="fill: #76dec6; stroke: #76dec6"/>
      <use xlink:href="#m02ec798839" x="560.338462" y="183.523688" style="fill: #76dec6; stroke: #76dec6"/>
      <use xlink:href="#m02ec798839" x="614.492308" y="189.72" style="fill: #76dec6; stroke: #76dec6"/>
-     <use xlink:href="#m02ec798839" x="668.646154" y="158.738441" style="fill: #76dec6; stroke: #76dec6"/>
+     <use xlink:href="#m02ec798839" x="668.646154" y="156.259917" style="fill: #76dec6; stroke: #76dec6"/>
     </g>
    </g>
    <g id="text_17">
@@ -268,7 +268,7 @@ z
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f8fa" x="614.492308" y="182.72" transform="rotate(-0 614.492308 182.72)">0</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f8fa" x="668.646154" y="151.738441" transform="rotate(-0 668.646154 151.738441)">25</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #f4f8fa" x="668.646154" y="149.259917" transform="rotate(-0 668.646154 149.259917)">27</text>
    </g>
   </g>
   <g id="text_29">
