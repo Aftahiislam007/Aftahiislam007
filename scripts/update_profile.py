@@ -16,8 +16,20 @@ query($login: String!) {
   user(login: $login) {
     id
     contributionsCollection {
-      startedAt endedAt totalCommitContributions totalPullRequestContributions
-      totalPullRequestReviewContributions contributionCalendar { totalContributions }
+      startedAt endedAt restrictedContributionsCount contributionCalendar { totalContributions }
+      commitContributionsByRepository(maxRepositories: 100) {
+        repository { isPrivate } contributions { totalCount }
+      }
+      pullRequestContributionsByRepository(maxRepositories: 100) {
+        repository { isPrivate } contributions { totalCount }
+      }
+      pullRequestReviewContributionsByRepository(maxRepositories: 100) {
+        repository { isPrivate } contributions { totalCount }
+      }
+      issueContributionsByRepository(maxRepositories: 100) {
+        repository { isPrivate } contributions { totalCount }
+      }
+      repositoryContributions(first: 100) { nodes { repository { isPrivate } } }
     }
   }
 }
@@ -114,16 +126,26 @@ def language_mix(projects):
     ) if total else ""
 
 
+def count(by_repository, private=False):
+    return sum(item["contributions"]["totalCount"]
+               for item in by_repository if item["repository"]["isPrivate"] == private)
+
+
 def activity(stats, projects):
     start = date.fromisoformat(stats["startedAt"][:10])
     end = date.fromisoformat(stats["endedAt"][:10])
     total = stats["contributionCalendar"]["totalContributions"]
+    breakdowns = [stats[f"{kind}ContributionsByRepository"]
+                  for kind in ("commit", "pullRequest", "pullRequestReview", "issue")]
+    commits, pulls, reviews, _ = (count(items) for items in breakdowns)
+    private = (stats["restrictedContributionsCount"]
+               + sum(count(items, private=True) for items in breakdowns)
+               + sum(node["repository"]["isPrivate"] for node in stats["repositoryContributions"]["nodes"]))
     blocks = [
         f"**{total:,} contributions** on my GitHub calendar · {start:%d %b %Y} – {end:%d %b %Y}",
-        "| Commit contributions | Pull requests opened | Pull request reviews |\n"
-        "| ---: | ---: | ---: |\n"
-        f"| {stats['totalCommitContributions']:,} | {stats['totalPullRequestContributions']:,} "
-        f"| {stats['totalPullRequestReviewContributions']:,} |",
+        "| Public commits | Public pull requests | Public reviews | Private contributions |\n"
+        "| ---: | ---: | ---: | ---: |\n"
+        f"| {commits:,} | {pulls:,} | {reviews:,} | {private:,} |",
     ]
     languages = language_mix(projects)
     if languages:
