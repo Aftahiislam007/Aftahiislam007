@@ -20,6 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
+      - name: Install chart renderer
+        run: |
+          python3 -m venv "$RUNNER_TEMP/profile-env"
+          "$RUNNER_TEMP/profile-env/bin/pip" install matplotlib==3.10.9
+          echo "$RUNNER_TEMP/profile-env/bin" >> "$GITHUB_PATH"
+
       - name: Read GitHub activity and refresh the project directory
         env:
           GH_TOKEN: ${{ github.token }}
@@ -27,10 +33,10 @@ jobs:
 
       - name: Save updated statistics
         run: |
-          if ! git diff --quiet -- README.md; then
+          git add README.md assets/charts/monthly.svg assets/charts/projects.svg
+          if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add README.md
             git commit -m 'Refresh profile activity'
             git push
           fi
