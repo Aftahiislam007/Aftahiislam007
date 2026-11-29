@@ -1,6 +1,6 @@
 # Mohammed Aftahi Islam
 
-**Backend software engineer · Bangladesh**
+## **Backend Software Engineer**
 
 Backend software developer with 3 years of experience specializing in building scalable and maintainable applications using NestJS and ASP.NET MVC. Skilled in designing RESTful APIs, optimizing database performance, and implementing clean, maintainable code following industry best practices. Passionate about delivering high-quality solutions that meet business needs.
 
