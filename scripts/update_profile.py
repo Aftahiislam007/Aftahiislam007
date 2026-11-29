@@ -103,8 +103,10 @@ def project_table(projects):
 def language_mix(projects):
     sizes = Counter()
     for repo in projects:
-        if not repo["isFork"]:
-            for edge in repo["languages"]["edges"]:
+        if repo["isFork"] or repo["languages"] is None:
+            continue
+        for edge in repo["languages"]["edges"] or []:
+            if edge is not None:
                 sizes[edge["node"]["name"]] += edge["size"]
     total = sum(sizes.values())
     return " · ".join(
