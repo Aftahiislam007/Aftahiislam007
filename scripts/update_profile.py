@@ -16,7 +16,7 @@ query($login: String!) {
   user(login: $login) {
     id
     contributionsCollection {
-      startedAt endedAt contributionCalendar { totalContributions }
+      startedAt endedAt restrictedContributionsCount contributionCalendar { totalContributions }
       commitContributionsByRepository(maxRepositories: 100) {
         repository { isPrivate } contributions { totalCount }
       }
@@ -126,21 +126,21 @@ def language_mix(projects):
     ) if total else ""
 
 
-def public_count(by_repository):
+def count(by_repository, private=False):
     return sum(item["contributions"]["totalCount"]
-               for item in by_repository if not item["repository"]["isPrivate"])
+               for item in by_repository if item["repository"]["isPrivate"] == private)
 
 
 def activity(stats, projects):
     start = date.fromisoformat(stats["startedAt"][:10])
     end = date.fromisoformat(stats["endedAt"][:10])
     total = stats["contributionCalendar"]["totalContributions"]
-    commits = public_count(stats["commitContributionsByRepository"])
-    pulls = public_count(stats["pullRequestContributionsByRepository"])
-    reviews = public_count(stats["pullRequestReviewContributionsByRepository"])
-    issues = public_count(stats["issueContributionsByRepository"])
-    created = sum(not node["repository"]["isPrivate"] for node in stats["repositoryContributions"]["nodes"])
-    private = max(total - commits - pulls - reviews - issues - created, 0)
+    breakdowns = [stats[f"{kind}ContributionsByRepository"]
+                  for kind in ("commit", "pullRequest", "pullRequestReview", "issue")]
+    commits, pulls, reviews, _ = (count(items) for items in breakdowns)
+    private = (stats["restrictedContributionsCount"]
+               + sum(count(items, private=True) for items in breakdowns)
+               + sum(node["repository"]["isPrivate"] for node in stats["repositoryContributions"]["nodes"]))
     blocks = [
         f"**{total:,} contributions** on my GitHub calendar · {start:%d %b %Y} – {end:%d %b %Y}",
         "| Public commits | Public pull requests | Public reviews | Private contributions |\n"
