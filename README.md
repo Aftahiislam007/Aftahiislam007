@@ -2,9 +2,21 @@
 
 **Backend software engineer · Bangladesh**
 
-I build HR and ERP software that helps teams track working hours, find employee records, and manage inventory. At NeosCoder Ltd., I work on a human resource management system with NestJS and MySQL.
+Backend software developer with 3 years of experience specializing in building scalable and maintainable applications using NestJS and ASP.NET MVC. Skilled in designing RESTful APIs, optimizing database performance, and implementing clean, maintainable code following industry best practices. Passionate about delivering high-quality solutions that meet business needs.
 
 [<img src="assets/logos/portfolio.jpg" width="18" height="18" alt=""> Portfolio](https://mohammed-aftahi-islam.netlify.app/) · [<img src="assets/logos/linkedin.svg" width="18" height="18" alt=""> LinkedIn](https://www.linkedin.com/in/aftahi9131b1138/) · [<img src="assets/logos/googlescholar.svg" width="18" height="18" alt=""> Google Scholar](https://scholar.google.com/citations?hl=en&user=HB1l41YAAAAJ) · [<img src="assets/logos/googledrive.svg" width="18" height="18" alt=""> Experience documents](https://drive.google.com/drive/folders/1w442kZ0SUNgAJVJdMo_soFvV20ULib9Q) · [<img src="assets/logos/hackerrank.svg" width="18" height="18" alt=""> HackerRank](https://www.hackerrank.com/aftahiislam2016) · [<img src="assets/logos/gmail.svg" width="18" height="18" alt=""> Email](mailto:aftahiislam2016@gmail.com)
+
+## Research publications
+
+I co-authored two papers in the ICADCML 2025 proceedings, published by Springer in *Advances in Distributed Computing and Machine Learning*.
+
+1. **Augmented 3D U-Net Architecture for Accurate Multimodal MRI Brain Tumor Segmentation**
+
+   Md. Ashiq Ul Islam Sajid, Din Mohammad Dohan, Abdullah All Mubin, **Mohammed Aftahi Islam**, and Al Jubayer Pial. pp. 143–155. [<img src="assets/logos/doi.svg" width="16" height="16" alt=""> DOI 10.1007/978-981-96-6721-5_11](https://doi.org/10.1007/978-981-96-6721-5_11)
+
+2. **Enhanced Calorie Estimation of Solid Foods Using Federated Learning and YOLO Models: A Distributed Approach for Collaborative Caloric Data Analysis**
+
+   Md. Ashiq Ul Islam Sajid, Abdullah All Mubin, **Mohammed Aftahi Islam**, Ripa Sarkar, Sumaya Binte Zilani Choya, and Md. Tamim Hasan. pp. 119–131. [<img src="assets/logos/doi.svg" width="16" height="16" alt=""> DOI 10.1007/978-981-96-6718-5_10](https://doi.org/10.1007/978-981-96-6718-5_10)
 
 ## GitHub activity
 
@@ -100,6 +112,8 @@ Commit counts cover my GitHub-attributed commits on each default branch over its
 
 **Backend Developer · NeosCoder Ltd.** (Akij Venture Group)
 
+I develop HR management software with NestJS and MySQL.
+
 **Previously · Junior Software Engineer, Excel IT AI Ltd.**
 
 I worked on Laravel and MySQL applications for HR and ERP teams. I added employee searches by joining date and department, built work-hour tracking, and updated attendance records, employee management, and inventory filters. I also developed applications with ASP.NET Core and ASP.NET Web API.
@@ -108,9 +122,26 @@ I worked on Laravel and MySQL applications for HR and ERP teams. I added employe
 
 | Area | Languages and tools |
 | --- | --- |
-| Backend | TypeScript, NestJS, C#, ASP.NET Core, ASP.NET Web API, PHP, Laravel, Python, Django |
+| Backend | TypeScript, NestJS, C#, ASP.NET MVC, ASP.NET Core, ASP.NET Web API, PHP, Laravel, Python, Django |
 | Databases | MySQL, SQL Server, PostgreSQL, Oracle, SQLite |
 | Frontend | JavaScript, React, Angular, HTML, CSS |
 | Development and testing | Git, Selenium, C++ |
+| Machine learning | scikit-learn, XGBoost, random forest regression, cross-validation, hyperparameter tuning with GridSearchCV |
+| Deep learning | TensorFlow, Keras, VGG16 image classification, experiment tracking with MLflow, DVC pipelines |
+| Document retrieval for RAG | LangChain text splitting, Sentence Transformers embeddings, semantic search with FAISS |
+| Data analysis | pandas, feature engineering, customer segmentation, SQL analytics, Power BI |
+
+<details>
+<summary>Data Science projects from my portfolio</summary>
+
+| Project | Methods used |
+| --- | --- |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> Data Extractor](https://github.com/Aftahiislam007/Data-extraction-from-files-using-RAG) | Retrieves relevant passages from uploaded documents using Sentence Transformers embeddings and FAISS similarity search. |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> Customer Trends Data Analysis](https://github.com/Aftahiislam007/customer-trends-data-analysis) | Creates customer segments from shopping data with pandas and PostgreSQL and presents the findings in Power BI. |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> Customer Churn Analysis](https://github.com/Aftahiislam007/Customer_Churn_Analysis) | Predicts churn with XGBoost and tunes the classifier using five-fold cross-validation scored by ROC AUC. |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> Kidney Disease Classification](https://github.com/Aftahiislam007/Kidney_Disease_Classification) | Classifies kidney images with a Keras VGG16 model and logs evaluation metrics in MLflow. |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> House Price Prediction](https://github.com/Aftahiislam007/HousePricePrediction) | Fits a random forest regressor to housing data and measures prediction error on a validation set using mean absolute error. |
+
+</details>
 
 Outside of software, I enjoy traveling and watching movies.
