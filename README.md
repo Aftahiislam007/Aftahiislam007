@@ -108,15 +108,32 @@ Commit counts cover my GitHub-attributed commits on each default branch over its
 
 <!-- activity:end -->
 
-## Experience
+## Work Experience
 
-**Backend Developer · NeosCoder Ltd.** (Akij Venture Group)
+### NeosCoder Ltd. · Software Engineer L1 (Backend)
 
-I develop HR management software with NestJS and MySQL.
+*2 February 2025 – Present · Akij Venture Group*
 
-**Previously · Junior Software Engineer, Excel IT AI Ltd.**
+- **MABI (Market Audit Business Intelligence).** I built NestJS APIs for Akij Food and Beverage Limited’s web dashboard and mobile audit app. My work covered auditor assignments, tour planning, survey questionnaires, and role-based permissions. The dashboard lets users filter outlets by location and date and compare the presence of Akij and competitor products. The backend uses TypeORM and MySQL.
+- **Metro Mart.** I contributed to the NestJS backend of Akij Venture Group’s e-commerce platform for Akij products. The REST APIs use TypeORM and MySQL for data access, JWT and role-based permissions for access control, and Swagger for documentation.
 
-I worked on Laravel and MySQL applications for HR and ERP teams. I added employee searches by joining date and department, built work-hour tracking, and updated attendance records, employee management, and inventory filters. I also developed applications with ASP.NET Core and ASP.NET Web API.
+### Excel IT AI Ltd. · Junior Software Engineer (Backend)
+
+*1 July 2023 – 30 June 2024*
+
+I maintained HR and ERP applications built with Laravel and MySQL. In the HR system, I added employee searches by joining date and department, built work-hour tracking, and updated attendance management. In the ERP system, I worked on employee management and inventory search filters.
+
+### eGeneration Ltd. · Trainee Software Engineer
+
+*22 May 2022 – 30 November 2022*
+
+I developed a layered .NET 6 Web API connecting the HR Management System to internal and external systems. I implemented employee and portal-user management with JWT authentication and role-based access. The API uses EF Core with SQL Server, NLog for logging, and xUnit and Moq for unit tests. [<img src="assets/logos/github.svg" width="14" height="14" alt=""> HR Management System](https://github.com/Aftahiislam007/eGen-HRMS)
+
+### Luminous Labs · Software Engineer (Intern)
+
+*6 March 2022 – 30 April 2022*
+
+I built PHP modules for Microweber, implemented create, read, update, and delete operations, and fixed bugs while working with Laravel and MySQL.
 
 ## Technical skills
 
