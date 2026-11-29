@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import subprocess
 
+from profile_charts import render_charts
+
 LOGIN = "Aftahiislam007"
 README = Path(__file__).resolve().parents[1] / "README.md"
 START = "<!-- activity:start -->"
@@ -17,7 +19,11 @@ query($login: String!) {
     id
     contributionsCollection {
       startedAt endedAt totalCommitContributions totalPullRequestContributions
-      totalPullRequestReviewContributions contributionCalendar { totalContributions }
+      totalPullRequestReviewContributions
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount } }
+      }
     }
   }
 }
@@ -81,6 +87,10 @@ def latest_commit(repo):
     return nodes[0]["committedDate"] if nodes else ""
 
 
+def github_link(label, url, logo="github"):
+    return f'[<img src="assets/logos/{logo}.svg" width="14" height="14" alt=""> {label}]({url})'
+
+
 def project_table(projects):
     rows = [
         "| Repository | My commits | Latest of mine | Stars | Forks |",
@@ -88,13 +98,13 @@ def project_table(projects):
     ]
     for repo in projects:
         url = repo["url"]
-        name = f"[{repo['name']}]({url})"
+        name = github_link(repo["name"], url)
         if repo["isFork"]:
             name += " (fork)"
         if repo["isArchived"]:
             name += " (archived)"
         commits = history(repo)["totalCount"]
-        count = f"[{commits:,}]({url}/commits/?author={LOGIN})" if commits else "0"
+        count = github_link(f"{commits:,}", f"{url}/commits/?author={LOGIN}") if commits else "0"
         latest = latest_commit(repo)[:10] or "—"
         rows.append(f"| {name} | {count} | {latest} | {repo['stargazerCount']:,} | {repo['forkCount']:,} |")
     return "\n".join(rows)
@@ -120,6 +130,7 @@ def activity(stats, projects):
     total = stats["contributionCalendar"]["totalContributions"]
     blocks = [
         f"**{total:,} contributions** on my GitHub calendar · {start:%d %b %Y} – {end:%d %b %Y}",
+        "![Monthly GitHub contributions for the last 12 calendar months](assets/charts/monthly.svg)",
         "| Commit contributions | Pull requests opened | Pull request reviews |\n"
         "| ---: | ---: | ---: |\n"
         f"| {stats['totalCommitContributions']:,} | {stats['totalPullRequestContributions']:,} "
@@ -131,6 +142,7 @@ def activity(stats, projects):
 
     blocks.extend([
         "### Project contributions",
+        "![Public projects with the most commits attributed to me on their default branches](assets/charts/projects.svg)",
         "Commit counts cover my GitHub-attributed commits on each default branch over its full history. "
         "Stars and forks are repository totals.",
     ])
@@ -143,8 +155,10 @@ def activity(stats, projects):
             project_table(sorted(projects, key=lambda repo: repo["name"].casefold())),
             "</details>",
         ])
-    blocks.append(f"[All repositories](https://github.com/{LOGIN}?tab=repositories) · "
-                  f"[Refresh history](https://github.com/{LOGIN}/{LOGIN}/actions/workflows/profile.yml)")
+    blocks.append(" · ".join([
+        github_link("All repositories", f"https://github.com/{LOGIN}?tab=repositories"),
+        github_link("Refresh history", f"https://github.com/{LOGIN}/{LOGIN}/actions/workflows/profile.yml", "githubactions"),
+    ]))
     return "\n\n".join(blocks)
 
 
@@ -155,7 +169,13 @@ def main():
     before = original.split(START)[0]
     after = original.split(END)[1]
     user = query_user(PROFILE)
-    section = activity(user["contributionsCollection"], projects_for(user["id"]))
+    stats = user["contributionsCollection"]
+    projects = projects_for(user["id"])
+    section = activity(stats, projects)
+    render_charts(
+        stats, {repo["name"]: history(repo)["totalCount"] for repo in projects},
+        README.parent / "assets/charts",
+    )
     updated = f"{before}{START}\n\n{section}\n\n{END}{after}"
     if updated != original:
         README.write_text(updated)
