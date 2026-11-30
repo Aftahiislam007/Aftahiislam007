@@ -22,13 +22,13 @@ I co-authored two papers in the ICADCML 2025 proceedings, published by Springer 
 
 <!-- activity:start -->
 
-**324 contributions** on my GitHub calendar · 23 Nov 2025 – 29 Nov 2026
+**327 contributions** on my GitHub calendar · 30 Nov 2025 – 30 Nov 2026
 
 ![Monthly GitHub contributions for the last 12 calendar months](assets/charts/monthly.svg)
 
 | Commit contributions | Pull requests opened | Pull request reviews |
 | ---: | ---: | ---: |
-| 136 | 42 | 0 |
+| 141 | 42 | 0 |
 
 **Top languages by code size** across my public, non-fork projects · Jupyter Notebook 34% · PHP 32% · C# 9% · CSS 7%
 
