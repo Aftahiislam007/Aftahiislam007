@@ -22,7 +22,7 @@ I co-authored two papers in the ICADCML 2025 proceedings, published by Springer 
 
 <!-- activity:start -->
 
-**317 contributions** on my GitHub calendar · 28 Dec 2025 – 29 Dec 2026
+**317 contributions** on my GitHub calendar · 28 Dec 2025 – 30 Dec 2026
 
 ![Monthly GitHub contributions for the last 12 calendar months](assets/charts/monthly.svg)
 
