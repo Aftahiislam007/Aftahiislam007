@@ -22,13 +22,13 @@ I co-authored two papers in the ICADCML 2025 proceedings, published by Springer 
 
 <!-- activity:start -->
 
-**317 contributions** on my GitHub calendar · 28 Dec 2025 – 30 Dec 2026
+**320 contributions** on my GitHub calendar · 28 Dec 2025 – 31 Dec 2026
 
 ![Monthly GitHub contributions for the last 12 calendar months](assets/charts/monthly.svg)
 
 | Commit contributions | Pull requests opened | Pull request reviews |
 | ---: | ---: | ---: |
-| 141 | 42 | 0 |
+| 143 | 42 | 0 |
 
 **Top languages by code size** across my public, non-fork projects · Jupyter Notebook 34% · PHP 32% · C# 9% · CSS 7%
 
@@ -42,12 +42,12 @@ Commit counts cover my GitHub-attributed commits on each default branch over its
 
 | Repository | My commits | Latest of mine | Stars | Forks |
 | --- | ---: | --- | ---: | ---: |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> email-sent-python](https://github.com/Aftahiislam007/email-sent-python) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 2](https://github.com/Aftahiislam007/email-sent-python/commits/?author=Aftahiislam007) | 2026-12-31 | 0 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> Santa-2026-The-Elf-Calculator](https://github.com/Aftahiislam007/Santa-2026-The-Elf-Calculator) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 2](https://github.com/Aftahiislam007/Santa-2026-The-Elf-Calculator/commits/?author=Aftahiislam007) | 2026-11-19 | 0 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> medical-diagnostic-assistant](https://github.com/Aftahiislam007/medical-diagnostic-assistant) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 13](https://github.com/Aftahiislam007/medical-diagnostic-assistant/commits/?author=Aftahiislam007) | 2026-08-28 | 0 | 0 |
-| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> Data-extraction-from-files-using-RAG](https://github.com/Aftahiislam007/Data-extraction-from-files-using-RAG) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 58](https://github.com/Aftahiislam007/Data-extraction-from-files-using-RAG/commits/?author=Aftahiislam007) | 2026-08-02 | 1 | 0 |
 
 <details>
-<summary>Browse all 50 public project repositories</summary>
+<summary>Browse all 51 public project repositories</summary>
 
 | Repository | My commits | Latest of mine | Stars | Forks |
 | --- | ---: | --- | ---: | ---: |
@@ -68,6 +68,7 @@ Commit counts cover my GitHub-attributed commits on each default branch over its
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> dynamic-survey](https://github.com/Aftahiislam007/dynamic-survey) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 1](https://github.com/Aftahiislam007/dynamic-survey/commits/?author=Aftahiislam007) | 2026-02-05 | 0 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> dynamic-survey-management](https://github.com/Aftahiislam007/dynamic-survey-management) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 48](https://github.com/Aftahiislam007/dynamic-survey-management/commits/?author=Aftahiislam007) | 2026-02-17 | 0 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> eGen-HRMS](https://github.com/Aftahiislam007/eGen-HRMS) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 2](https://github.com/Aftahiislam007/eGen-HRMS/commits/?author=Aftahiislam007) | 2023-02-04 | 0 | 0 |
+| [<img src="assets/logos/github.svg" width="14" height="14" alt=""> email-sent-python](https://github.com/Aftahiislam007/email-sent-python) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 2](https://github.com/Aftahiislam007/email-sent-python/commits/?author=Aftahiislam007) | 2026-12-31 | 0 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> frontend](https://github.com/Aftahiislam007/frontend) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 1](https://github.com/Aftahiislam007/frontend/commits/?author=Aftahiislam007) | 2023-03-23 | 0 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> generative-ai-for-beginners](https://github.com/Aftahiislam007/generative-ai-for-beginners) (fork) | 0 | — | 1 | 0 |
 | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> HospitalManagement](https://github.com/Aftahiislam007/HospitalManagement) | [<img src="assets/logos/github.svg" width="14" height="14" alt=""> 3](https://github.com/Aftahiislam007/HospitalManagement/commits/?author=Aftahiislam007) | 2023-11-06 | 0 | 0 |
